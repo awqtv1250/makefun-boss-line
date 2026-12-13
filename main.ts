@@ -1,4 +1,5 @@
-import { mkdirSync, writeFileSync } from 'fs';
-const line = "Your 6:04 p.m. Friday 'quick question' took my weekend, so next time it can wait in your drafts until Monday like the rest of us wait for your decisions.";
+import { mkdirSync, writeFileSync } from 'node:fs';
+// The unsent reply, saved for a braver Monday.
+const entryText = "Since my last three weekends became your 'quick questions,' I'm promoting your 6 p.m. Friday messages to Monday-morning problems.";
 mkdirSync('/output', { recursive: true });
-writeFileSync('/output/entry.txt', line);
+writeFileSync('/output/entry.txt', entryText, 'utf8');
